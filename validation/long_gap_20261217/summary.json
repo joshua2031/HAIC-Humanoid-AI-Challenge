@@ -1,0 +1,528 @@
+{
+  "sha256": "a0a4aaa3d3bb564f5a7c02222910239b22ce05a22abcc6dce05ff4da0faebc82",
+  "files": 103,
+  "official_files_unchanged": 2212,
+  "handoff_comparison": [
+    {
+      "ms": 20,
+      "trials": 18,
+      "previous_fallback": 0,
+      "latest_fallback": 0,
+      "previous_max": 80,
+      "latest_max": 80
+    },
+    {
+      "ms": 40,
+      "trials": 18,
+      "previous_fallback": 0,
+      "latest_fallback": 0,
+      "previous_max": 100,
+      "latest_max": 100
+    },
+    {
+      "ms": 60,
+      "trials": 18,
+      "previous_fallback": 0,
+      "latest_fallback": 0,
+      "previous_max": 120,
+      "latest_max": 110
+    },
+    {
+      "ms": 80,
+      "trials": 18,
+      "previous_fallback": 0,
+      "latest_fallback": 0,
+      "previous_max": 140,
+      "latest_max": 110
+    },
+    {
+      "ms": 100,
+      "trials": 18,
+      "previous_fallback": 0,
+      "latest_fallback": 0,
+      "previous_max": 160,
+      "latest_max": 110
+    },
+    {
+      "ms": 120,
+      "trials": 18,
+      "previous_fallback": 0,
+      "latest_fallback": 0,
+      "previous_max": 180,
+      "latest_max": 110
+    },
+    {
+      "ms": 140,
+      "trials": 18,
+      "previous_fallback": 0,
+      "latest_fallback": 0,
+      "previous_max": 200,
+      "latest_max": 110
+    },
+    {
+      "ms": 160,
+      "trials": 18,
+      "previous_fallback": 4,
+      "latest_fallback": 0,
+      "previous_max": 220,
+      "latest_max": 110
+    },
+    {
+      "ms": 180,
+      "trials": 18,
+      "previous_fallback": 8,
+      "latest_fallback": 0,
+      "previous_max": 240,
+      "latest_max": 110
+    },
+    {
+      "ms": 200,
+      "trials": 18,
+      "previous_fallback": 12,
+      "latest_fallback": 0,
+      "previous_max": 260,
+      "latest_max": 110
+    },
+    {
+      "ms": 220,
+      "trials": 18,
+      "previous_fallback": 18,
+      "latest_fallback": 0,
+      "previous_max": 280,
+      "latest_max": 110
+    },
+    {
+      "ms": 240,
+      "trials": 18,
+      "previous_fallback": 18,
+      "latest_fallback": 0,
+      "previous_max": 300,
+      "latest_max": 110
+    },
+    {
+      "ms": 300,
+      "trials": 18,
+      "previous_fallback": 18,
+      "latest_fallback": 0,
+      "previous_max": 360,
+      "latest_max": 110
+    },
+    {
+      "ms": 400,
+      "trials": 18,
+      "previous_fallback": 18,
+      "latest_fallback": 0,
+      "previous_max": 460,
+      "latest_max": 110
+    },
+    {
+      "ms": 500,
+      "trials": 18,
+      "previous_fallback": 18,
+      "latest_fallback": 0,
+      "previous_max": 560,
+      "latest_max": 110
+    }
+  ],
+  "regression_passed": 147,
+  "synthetic": {
+    "trials": 270,
+    "max_gap_ms": 110,
+    "fallback": 0
+  },
+  "injected": {
+    "missions": [
+      {
+        "mission": 3,
+        "verdict": "PASS",
+        "seconds": 71.06
+      },
+      {
+        "mission": 6,
+        "verdict": "PASS",
+        "seconds": 47.05
+      }
+    ],
+    "complete": true,
+    "passed": 2,
+    "respawns": 0,
+    "mission_seconds": 118.11,
+    "joint_commands": 5321,
+    "max_gap_ms": 80,
+    "over_200_ms": [],
+    "per_mission": {
+      "3": {
+        "count": 3373,
+        "max_ms": 80
+      },
+      "6": {
+        "count": 1948,
+        "max_ms": 80
+      }
+    },
+    "handoffs": [
+      {
+        "mission": 3,
+        "finish": 33.942,
+        "observer_time": 33.942,
+        "identical_target_ms": [
+          0,
+          80,
+          160,
+          240
+        ]
+      },
+      {
+        "mission": 3,
+        "finish": 46.58,
+        "observer_time": 46.58,
+        "identical_target_ms": [
+          0,
+          80,
+          160,
+          240
+        ]
+      },
+      {
+        "mission": 3,
+        "finish": 60.5,
+        "observer_time": 60.5,
+        "identical_target_ms": [
+          0,
+          80,
+          160,
+          240
+        ]
+      },
+      {
+        "mission": 6,
+        "finish": 102.042,
+        "observer_time": 102.042,
+        "identical_target_ms": [
+          0,
+          80,
+          160,
+          240
+        ]
+      }
+    ],
+    "confirmed_recovery": true,
+    "landed": 3,
+    "gt_published": false,
+    "velocity_commands_nonzero": 0,
+    "withheld": [
+      {
+        "phase": "gait",
+        "begin": 30982,
+        "end": 31482,
+        "encoders": 24
+      },
+      {
+        "phase": "rest",
+        "begin": 34042,
+        "end": 34542,
+        "encoders": 24
+      },
+      {
+        "phase": "gait",
+        "begin": 43820,
+        "end": 44320,
+        "encoders": 24
+      },
+      {
+        "phase": "rest",
+        "begin": 46680,
+        "end": 47180,
+        "encoders": 24
+      },
+      {
+        "phase": "gait",
+        "begin": 58140,
+        "end": 58640,
+        "encoders": 24
+      },
+      {
+        "phase": "rest",
+        "begin": 60600,
+        "end": 61100,
+        "encoders": 24
+      },
+      {
+        "phase": "gait",
+        "begin": 101352,
+        "end": 101852,
+        "encoders": 25
+      },
+      {
+        "phase": "rest",
+        "begin": 102142,
+        "end": 102642,
+        "encoders": 24
+      }
+    ],
+    "jump_gaps": [
+      [
+        "0.500s",
+        "1",
+        "6",
+        "False"
+      ],
+      [
+        "0.500s",
+        "2",
+        "16",
+        "False"
+      ],
+      [
+        "0.500s",
+        "3",
+        "36",
+        "False"
+      ]
+    ],
+    "kick_tick_gap_ms": 490,
+    "kick_last_tick": 0.86
+  },
+  "web": {
+    "missions": [
+      {
+        "mission": 4,
+        "verdict": "PASS",
+        "seconds": 33.28
+      },
+      {
+        "mission": 5,
+        "verdict": "PASS",
+        "seconds": 72.53
+      },
+      {
+        "mission": 1,
+        "verdict": "PASS",
+        "seconds": 12.73
+      },
+      {
+        "mission": 2,
+        "verdict": "PASS",
+        "seconds": 18.15
+      },
+      {
+        "mission": 3,
+        "verdict": "PASS",
+        "seconds": 56.91
+      },
+      {
+        "mission": 6,
+        "verdict": "PASS",
+        "seconds": 38.41
+      }
+    ],
+    "complete": true,
+    "passed": 6,
+    "respawns": 0,
+    "mission_seconds": 232.01,
+    "joint_commands": 10653,
+    "max_gap_ms": 80,
+    "over_200_ms": [],
+    "per_mission": {
+      "4": {
+        "count": 1156,
+        "max_ms": 22
+      },
+      "5": {
+        "count": 2480,
+        "max_ms": 22
+      },
+      "1": {
+        "count": 660,
+        "max_ms": 20
+      },
+      "2": {
+        "count": 1076,
+        "max_ms": 20
+      },
+      "3": {
+        "count": 3149,
+        "max_ms": 80
+      },
+      "6": {
+        "count": 2132,
+        "max_ms": 80
+      }
+    },
+    "handoffs": [
+      {
+        "mission": 3,
+        "finish": 158.22,
+        "observer_time": 158.22,
+        "identical_target_ms": [
+          0,
+          80,
+          160
+        ],
+        "first_changed_ms": 180
+      },
+      {
+        "mission": 3,
+        "finish": 168.52,
+        "observer_time": 168.52,
+        "identical_target_ms": [
+          0,
+          80,
+          160
+        ],
+        "first_changed_ms": 180
+      },
+      {
+        "mission": 3,
+        "finish": 179.74,
+        "observer_time": 179.74,
+        "identical_target_ms": [
+          0,
+          80,
+          160
+        ],
+        "first_changed_ms": 180
+      },
+      {
+        "mission": 6,
+        "finish": 223.55,
+        "observer_time": 223.55,
+        "identical_target_ms": [
+          0,
+          70,
+          150
+        ],
+        "first_changed_ms": 170
+      }
+    ],
+    "confirmed_recovery": true,
+    "landed": 3,
+    "gt_published": false,
+    "velocity_commands_nonzero": 0,
+    "instruction_to_verdict_s": 262.56,
+    "prompt_to_observed_web_done_s": 262.89,
+    "gpu_services_verified": true,
+    "rooms_correct": 3,
+    "prompt_count": 1,
+    "recording": {
+      "window_target_fps": 15,
+      "robot_camera_frames": 2672
+    }
+  },
+  "jumps": {
+    "trials": 968,
+    "passed": 968,
+    "intervals": {
+      "0": {
+        "ok": 8
+      },
+      "80": {
+        "ok": 160
+      },
+      "120": {
+        "ok": 160
+      },
+      "160": {
+        "ok": 160
+      },
+      "200": {
+        "ok": 160
+      },
+      "300": {
+        "ok": 160
+      },
+      "500": {
+        "ok": 160
+      }
+    },
+    "failed": [],
+    "goals": null,
+    "max_gap_ms": 80,
+    "releases": null
+  },
+  "kicks": {
+    "trials": 365,
+    "passed": 365,
+    "intervals": {
+      "0": {
+        "ok": 5
+      },
+      "80": {
+        "ok": 60
+      },
+      "120": {
+        "ok": 60
+      },
+      "160": {
+        "ok": 60
+      },
+      "200": {
+        "ok": 60
+      },
+      "300": {
+        "ok": 60
+      },
+      "500": {
+        "ok": 60
+      }
+    },
+    "failed": [],
+    "goals": 365,
+    "max_gap_ms": 100,
+    "releases": 0
+  },
+  "after_kick": {
+    "trials": 75,
+    "passed": 75,
+    "intervals": {
+      "200": {
+        "ok": 25
+      },
+      "300": {
+        "ok": 25
+      },
+      "500": {
+        "ok": 25
+      }
+    },
+    "failed": [],
+    "goals": 75,
+    "max_gap_ms": 110,
+    "releases": 0
+  },
+  "combined": {
+    "trials": 40,
+    "passed": 40,
+    "intervals": {
+      "500": {
+        "ok": 40
+      }
+    },
+    "failed": [],
+    "goals": 40,
+    "max_gap_ms": 80,
+    "releases": 0
+  },
+  "holdout": {
+    "baseline": {
+      "trials": 24,
+      "goals": 24,
+      "confirmed": 24,
+      "stable": 24,
+      "passed": 24,
+      "fallback": 0,
+      "max_gap_ms": 140,
+      "failed": []
+    },
+    "double": {
+      "trials": 24,
+      "goals": 24,
+      "confirmed": 24,
+      "stable": 24,
+      "passed": 24,
+      "fallback": 0,
+      "max_gap_ms": 120,
+      "failed": []
+    }
+  }
+}

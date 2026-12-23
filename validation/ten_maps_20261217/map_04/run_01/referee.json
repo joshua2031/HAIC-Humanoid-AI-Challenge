@@ -1,0 +1,42 @@
+{
+  "run": {
+    "started_at": "2026-12-17T19:59:18+09:00",
+    "package": "haic-map04-bo02bejy",
+    "mode": "instruction (web page)",
+    "config": "/home/aril/Downloads/workspace_makingrobotai/1_FinalCompetition/server_20261217/route_validation/web_validation/ten_maps_20261217/map_04/run_01/web-config.yaml",
+    "scenario": "/home/aril/Downloads/workspace_makingrobotai/1_FinalCompetition/server_20261217/route_validation/web_validation/ten_maps_20261217/map_04/run_01/scenario.yaml",
+    "referee": {
+      "goal_radius_m": 0.5,
+      "cone_box_m": 0.5,
+      "cone_box_offset_m": 0.75,
+      "m4_room": "classroom",
+      "m1_goal": null,
+      "m2_color": null
+    },
+    "plans": [
+      {
+        "instruction": "Prioritize the middle, north, and south doors in that order to identify the rooms and deliver the pencil to the classroom. Then use the Panda arm to pick up the pencil and insert it into the holder. Find and approach the green traffic cone, then cross the cliff course from its entrance to its exit. Next, walk to (15.5, 5.0) in the corridor. Finally, find the soccer ball and kick it into the goal.",
+        "steps": [],
+        "missions": [],
+        "planned_at": "2026-12-17T19:59:53+09:00",
+        "error": "RuntimeError: Team 16 SSH connection closed. Check the gpu-team16 alias and release"
+      }
+    ],
+    "ended_at": "2026-12-17T19:59:56+09:00"
+  },
+  "missions": [],
+  "total": {
+    "missions": 0,
+    "passed": 0,
+    "failed": 0,
+    "not_judged": 0,
+    "mission_seconds": 0,
+    "respawns": 0,
+    "penalty_seconds": 0.0,
+    "total_seconds": 0.0,
+    "run_seconds": 38.11,
+    "by_mission": [],
+    "complete": true,
+    "updated_at": "2026-12-17T19:59:56+09:00"
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+*.pem
+*kubeconfig*
+drvie.md
+deployment*.json
+validation/**/runner.log

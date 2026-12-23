@@ -1,0 +1,9 @@
+# Available on Ubuntu 22.04 / ROS 2 Humble.
+ros-humble-rclpy
+ros-humble-tf2-ros
+ros-humble-tf2-msgs
+ros-humble-sensor-msgs-py
+ros-humble-geometry-msgs
+ros-humble-nav-msgs
+ros-humble-robot-state-publisher
+ros-humble-trajectory-msgs

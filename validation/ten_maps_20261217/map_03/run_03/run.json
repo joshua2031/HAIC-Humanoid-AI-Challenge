@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python3",
+    "main.py",
+    "--llm-web",
+    "--scenario",
+    "/home/aril/Downloads/workspace_makingrobotai/1_FinalCompetition/server_20261217/route_validation/web_validation/ten_maps_20261217/map_03/run_03/scenario.yaml",
+    "--config",
+    "/home/aril/Downloads/workspace_makingrobotai/1_FinalCompetition/server_20261217/route_validation/web_validation/ten_maps_20261217/map_03/run_03/web-config.yaml"
+  ],
+  "ros_domain": 73,
+  "launched": "2026-12-17T20:28:03+09:00",
+  "submitted": "2026-12-17T20:28:13+09:00",
+  "terminal": "2026-12-17T20:32:31+09:00",
+  "exit_code": 0,
+  "ended": "2026-12-17T20:32:35+09:00"
+}

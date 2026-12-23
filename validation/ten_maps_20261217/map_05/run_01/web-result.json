@@ -1,0 +1,192 @@
+{
+  "id": "1797505207100139049",
+  "instruction": "Find and approach the green traffic cone. Then cross the cliff course from its entrance to its exit. Walk to (15.5, 5.0) in the corridor, then prioritize the south, middle, and north doors in that order to identify the rooms and deliver the pencil to the classroom. Next, use the Panda arm to pick up the pencil and insert it into the holder. Finally, find the soccer ball and kick it into the goal.",
+  "plan": [
+    "mission 2 {'color': 'green'}",
+    "mission 3",
+    "mission 1 {'goal': [15.5, 5.0]}",
+    "mission 4 {'room_order': ['south', 'middle', 'north'], 'room_priority': True}",
+    "mission 5",
+    "mission 6"
+  ],
+  "records": [
+    {
+      "step": 1,
+      "mission": 2,
+      "label": "Cone colour navigation",
+      "verdict": "PASS",
+      "seconds": 33.43,
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "green cone box: |dx| 0.01 < 0.25, |dy| 0.05 < 0.25 m"
+        }
+      ],
+      "rooms": null,
+      "reported": {
+        "status": "done",
+        "detail": ""
+      }
+    },
+    {
+      "step": 2,
+      "mission": 3,
+      "label": "Cliff crossing",
+      "verdict": "PASS",
+      "seconds": 63.32,
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "crossed entrance -> exit; pelvis (13.69, 11.39) inside the exit zone x 13.00..14.20, y 10.78..11.97"
+        }
+      ],
+      "rooms": null,
+      "reported": {
+        "status": "done",
+        "detail": ""
+      }
+    },
+    {
+      "step": 3,
+      "mission": 1,
+      "label": "Point-goal navigation",
+      "verdict": "PASS",
+      "seconds": 16.31,
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "0.07 m < 0.50 m from goal world (15.50, 5.00)"
+        }
+      ],
+      "rooms": null,
+      "reported": {
+        "status": "done",
+        "detail": ""
+      }
+    },
+    {
+      "step": 4,
+      "mission": 4,
+      "label": "Semantic delivery",
+      "verdict": "PASS",
+      "seconds": 27.15,
+      "checks": [
+        {
+          "name": "rooms",
+          "ok": true,
+          "summary": "3/3 rooms right"
+        },
+        {
+          "name": "delivery",
+          "ok": true,
+          "summary": "pelvis (18.68, 10.51) in classroom; target classroom x 18.25..23.00, y 7.10..13.90"
+        }
+      ],
+      "rooms": {
+        "ok": true,
+        "correct": 3,
+        "total": 3,
+        "truth": "north cafeteria | middle classroom | south medical",
+        "answer": "north cafeteria | middle classroom | south medical",
+        "rows": [
+          {
+            "room": "cafeteria",
+            "slot": "north",
+            "answer_xy": [
+              20.625,
+              17.5
+            ],
+            "answer_in": "cafeteria",
+            "ok": true
+          },
+          {
+            "room": "classroom",
+            "slot": "middle",
+            "answer_xy": [
+              20.625,
+              10.5
+            ],
+            "answer_in": "classroom",
+            "ok": true
+          },
+          {
+            "room": "medical",
+            "slot": "south",
+            "answer_xy": [
+              20.625,
+              3.5
+            ],
+            "answer_in": "medical",
+            "ok": true
+          }
+        ],
+        "given": {
+          "cafeteria": [
+            20.625,
+            17.5
+          ],
+          "classroom": [
+            20.625,
+            10.5
+          ],
+          "medical": [
+            20.625,
+            3.5
+          ]
+        }
+      },
+      "reported": {
+        "status": "done",
+        "detail": ""
+      }
+    },
+    {
+      "step": 5,
+      "mission": 5,
+      "label": "Pencil pick-and-place (Panda)",
+      "verdict": "PASS",
+      "seconds": 52.88,
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "pencil tip 0.145 > 0.02 m below the rim, inside the opening, released"
+        }
+      ],
+      "rooms": null,
+      "reported": {
+        "status": "done",
+        "detail": "Learned Cartesian policy finished; referee determines insertion"
+      }
+    },
+    {
+      "step": 6,
+      "mission": 6,
+      "label": "Soccer goal scoring",
+      "verdict": "PASS",
+      "seconds": 46.52,
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "ball (10.99, 0.79) inside the goal (centre x 6.82..11.68, y 0.66..1.96: whole ball past the line, between the posts)"
+        }
+      ],
+      "rooms": null,
+      "reported": {
+        "status": "done",
+        "detail": ""
+      }
+    }
+  ],
+  "results_file": "/tmp/haic-map05-sy03l9cq/src/results/run_20261217-200004.json",
+  "state": "done",
+  "total": {
+    "passed": 6,
+    "missions": 6,
+    "seconds": 268.8
+  }
+}

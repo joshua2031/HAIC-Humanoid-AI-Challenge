@@ -1,0 +1,8 @@
+maximum checkpoint difference 0.0
+train 6048 of 6048
+val 1048 of 1050
+test 1626 of 1626
+val {'valid': 1920, 'valid_accept': 1849, 'wrong_accept': 0, 'invalid': 1920}
+test {'valid': 3072, 'valid_accept': 3015, 'wrong_accept': 0, 'invalid': 3072}
+pair model reproduced
+m4_training_features.zip 18607910 2d2683c205bac9657048ece6f23db1e43fa75c7cd5d9e67c76ea736e8cd542ae

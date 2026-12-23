@@ -1,0 +1,37 @@
+{
+  "sha256": {
+    "release": "9dd91896f7579e428cb2b89853e27c34d588e78b0855018e1bdf24ea833b386a",
+    "jump_arm": "67039bc431671faa5cd03d48c6ab3a17add68dbcd9e6a51f5c0d1c83dc3e376c",
+    "soccer": "a4c32622c09a7d23a25a00c138eb1671e1abedd684f2f0fba881668fec6a8689",
+    "rooms": "2d2683c205bac9657048ece6f23db1e43fa75c7cd5d9e67c76ea736e8cd542ae"
+  },
+  "jump_export": {
+    "arrays": 21,
+    "max_abs_diff": 2.9531932455029164e-14,
+    "model_sha256": "fb8a8913ef54a19843c4d0547802a805cecba1fe395c71562e35f5ef3d6e9667"
+  },
+  "arm_refit": {
+    "arrays": 4,
+    "max_abs_diff": 1.0245138071240945e-12,
+    "model_sha256": "7824696cbdfcdf4de106468f3c123ddae6c28b3c8333a54824faf0c0f63cc9f1",
+    "samples": 60000
+  },
+  "soccer_archive_matches": [
+    "entry_ball.npz",
+    "entry_brake.npz",
+    "entry_guard.npz",
+    "entry_keeper.npz",
+    "entry_strike.npz",
+    "entry_support.npz",
+    "field_ball.npz",
+    "field_guard.npz"
+  ],
+  "soccer_refit": [
+    "entry_ball.npz",
+    "entry_brake.npz",
+    "entry_guard.npz",
+    "entry_keeper.npz",
+    "entry_strike.npz",
+    "entry_support.npz"
+  ]
+}

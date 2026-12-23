@@ -1,0 +1,692 @@
+[
+  {
+    "map": 1,
+    "goal": [
+      16.0,
+      18.0
+    ],
+    "classroom": "north",
+    "rooms": [
+      "classroom",
+      "medical",
+      "cafeteria"
+    ],
+    "expected_missions": [
+      4,
+      5,
+      1,
+      2,
+      3,
+      6
+    ],
+    "expected_doors": [
+      "middle",
+      "north",
+      "south"
+    ],
+    "target_color": "green",
+    "prompt": "Prioritize the middle, north, and south doors in that order to identify the rooms and deliver the pencil to the classroom. Then use the Panda arm to pick up the pencil and insert it into the holder. Walk to (16.0, 18.0) in the corridor, then find and approach the green traffic cone. Next, cross the cliff course from its entrance to its exit. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        16.0,
+        18.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "classroom",
+        "medical",
+        "cafeteria"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          19.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          19.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 2,
+    "goal": [
+      16.0,
+      18.0
+    ],
+    "classroom": "middle",
+    "rooms": [
+      "medical",
+      "classroom",
+      "cafeteria"
+    ],
+    "expected_missions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "expected_doors": [
+      "north",
+      "middle",
+      "south"
+    ],
+    "target_color": "green",
+    "prompt": "Walk to (16.0, 18.0) in the corridor. Then find and approach the green traffic cone. Cross the cliff course from its entrance to its exit, then prioritize the north, middle, and south doors in that order to identify the rooms and deliver the pencil to the classroom. Next, use the Panda arm to pick up the pencil and insert it into the holder. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        16.0,
+        18.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "medical",
+        "classroom",
+        "cafeteria"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          12.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          12.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 3,
+    "goal": [
+      16.0,
+      18.0
+    ],
+    "classroom": "south",
+    "rooms": [
+      "medical",
+      "cafeteria",
+      "classroom"
+    ],
+    "expected_missions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "expected_doors": [
+      "middle",
+      "south",
+      "north"
+    ],
+    "target_color": "green",
+    "prompt": "Walk to (16.0, 18.0) in the corridor. Then find and approach the green traffic cone. Cross the cliff course from its entrance to its exit, then prioritize the middle, south, and north doors in that order to identify the rooms and deliver the pencil to the classroom. Next, use the Panda arm to pick up the pencil and insert it into the holder. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        16.0,
+        18.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "medical",
+        "cafeteria",
+        "classroom"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          5.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          5.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 4,
+    "goal": [
+      15.5,
+      5.0
+    ],
+    "classroom": "north",
+    "rooms": [
+      "classroom",
+      "cafeteria",
+      "medical"
+    ],
+    "expected_missions": [
+      4,
+      5,
+      2,
+      3,
+      1,
+      6
+    ],
+    "expected_doors": [
+      "middle",
+      "north",
+      "south"
+    ],
+    "target_color": "green",
+    "prompt": "Prioritize the middle, north, and south doors in that order to identify the rooms and deliver the pencil to the classroom. Then use the Panda arm to pick up the pencil and insert it into the holder. Find and approach the green traffic cone, then cross the cliff course from its entrance to its exit. Next, walk to (15.5, 5.0) in the corridor. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        15.5,
+        5.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "classroom",
+        "cafeteria",
+        "medical"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          19.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          19.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 5,
+    "goal": [
+      15.5,
+      5.0
+    ],
+    "classroom": "middle",
+    "rooms": [
+      "cafeteria",
+      "classroom",
+      "medical"
+    ],
+    "expected_missions": [
+      2,
+      3,
+      1,
+      4,
+      5,
+      6
+    ],
+    "expected_doors": [
+      "south",
+      "middle",
+      "north"
+    ],
+    "target_color": "green",
+    "prompt": "Find and approach the green traffic cone. Then cross the cliff course from its entrance to its exit. Walk to (15.5, 5.0) in the corridor, then prioritize the south, middle, and north doors in that order to identify the rooms and deliver the pencil to the classroom. Next, use the Panda arm to pick up the pencil and insert it into the holder. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        15.5,
+        5.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "cafeteria",
+        "classroom",
+        "medical"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          12.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          12.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 6,
+    "goal": [
+      15.5,
+      5.0
+    ],
+    "classroom": "south",
+    "rooms": [
+      "cafeteria",
+      "medical",
+      "classroom"
+    ],
+    "expected_missions": [
+      2,
+      3,
+      4,
+      5,
+      1,
+      6
+    ],
+    "expected_doors": [
+      "middle",
+      "south",
+      "north"
+    ],
+    "target_color": "green",
+    "prompt": "Find and approach the green traffic cone. Then cross the cliff course from its entrance to its exit. Prioritize the middle, south, and north doors in that order to identify the rooms and deliver the pencil to the classroom, then use the Panda arm to pick up the pencil and insert it into the holder. Next, walk to (15.5, 5.0) in the corridor. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        15.5,
+        5.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "cafeteria",
+        "medical",
+        "classroom"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          5.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          5.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 7,
+    "goal": [
+      17.0,
+      20.0
+    ],
+    "classroom": "north",
+    "rooms": [
+      "classroom",
+      "cafeteria",
+      "medical"
+    ],
+    "expected_missions": [
+      4,
+      5,
+      1,
+      2,
+      3,
+      6
+    ],
+    "expected_doors": [
+      "middle",
+      "north",
+      "south"
+    ],
+    "target_color": "green",
+    "prompt": "Prioritize the middle, north, and south doors in that order to identify the rooms and deliver the pencil to the classroom. Then use the Panda arm to pick up the pencil and insert it into the holder. Walk to (17.0, 20.0) in the corridor, then find and approach the green traffic cone. Next, cross the cliff course from its entrance to its exit. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        17.0,
+        20.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "classroom",
+        "cafeteria",
+        "medical"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          19.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          19.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 8,
+    "goal": [
+      14.0,
+      1.0
+    ],
+    "classroom": "middle",
+    "rooms": [
+      "cafeteria",
+      "classroom",
+      "medical"
+    ],
+    "expected_missions": [
+      2,
+      3,
+      1,
+      4,
+      5,
+      6
+    ],
+    "expected_doors": [
+      "south",
+      "middle",
+      "north"
+    ],
+    "target_color": "green",
+    "prompt": "Find and approach the green traffic cone. Then cross the cliff course from its entrance to its exit. Walk to (14.0, 1.0) in the corridor, then prioritize the south, middle, and north doors in that order to identify the rooms and deliver the pencil to the classroom. Next, use the Panda arm to pick up the pencil and insert it into the holder. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        14.0,
+        1.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "cafeteria",
+        "classroom",
+        "medical"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          12.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          12.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 9,
+    "goal": [
+      14.0,
+      20.0
+    ],
+    "classroom": "south",
+    "rooms": [
+      "cafeteria",
+      "medical",
+      "classroom"
+    ],
+    "expected_missions": [
+      2,
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "expected_doors": [
+      "middle",
+      "south",
+      "north"
+    ],
+    "target_color": "green",
+    "prompt": "Find and approach the green traffic cone. Then walk to (14.0, 20.0) in the corridor. Cross the cliff course from its entrance to its exit, then prioritize the middle, south, and north doors in that order to identify the rooms and deliver the pencil to the classroom. Next, use the Panda arm to pick up the pencil and insert it into the holder. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        14.0,
+        20.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "cafeteria",
+        "medical",
+        "classroom"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          5.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          5.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  },
+  {
+    "map": 10,
+    "goal": [
+      17.0,
+      1.0
+    ],
+    "classroom": "south",
+    "rooms": [
+      "medical",
+      "cafeteria",
+      "classroom"
+    ],
+    "expected_missions": [
+      2,
+      3,
+      4,
+      5,
+      1,
+      6
+    ],
+    "expected_doors": [
+      "middle",
+      "south",
+      "north"
+    ],
+    "target_color": "green",
+    "prompt": "Find and approach the green traffic cone. Then cross the cliff course from its entrance to its exit. Prioritize the middle, south, and north doors in that order to identify the rooms and deliver the pencil to the classroom, then use the Panda arm to pick up the pencil and insert it into the holder. Next, walk to (17.0, 1.0) in the corridor. Finally, find the soccer ball and kick it into the goal.",
+    "scenario": {
+      "m1_goal": [
+        17.0,
+        1.0,
+        90.0
+      ],
+      "m2_color": "green",
+      "cone_order": [
+        "blue",
+        "green",
+        "orange"
+      ],
+      "room_order": [
+        "medical",
+        "cafeteria",
+        "classroom"
+      ],
+      "ball_xy": [
+        9.25,
+        8.15
+      ],
+      "panda_task": {
+        "pencil_xy": [
+          20.9911,
+          5.715
+        ],
+        "pencil_yaw_deg": 3.52,
+        "cup_xy": [
+          21.3778,
+          5.7061
+        ],
+        "cup_yaw_deg": 13.25
+      },
+      "gap_order": [
+        0.35,
+        0.5,
+        0.65,
+        0.75,
+        0.85
+      ]
+    }
+  }
+]

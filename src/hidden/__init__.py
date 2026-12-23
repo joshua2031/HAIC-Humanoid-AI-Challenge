@@ -1,0 +1,1 @@
+"""Optional scene helpers kept separate from the simulator's public APIs."""

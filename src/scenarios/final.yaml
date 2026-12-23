@@ -1,0 +1,10 @@
+m1_goal: [16.7544, 12.2909, 90.0]        # mission 1 goal: world x, y, yaw_deg
+m2_color: green             # mission 2 target cone: green | blue | orange
+cone_order: [blue, green, orange]   # cone colours left -> right (x 14.0, 15.5, 17.0)
+room_order: [medical, cafeteria, classroom]   # rooms north -> south (y 17.5, 10.5, 3.5)
+ball_xy: [7.7058, 5.6842]
+panda_task:                    # mission 5: pencil and holder on the desk (world frame)
+  pencil_xy: [21.1441, 5.6497]
+  pencil_yaw_deg: 23.16
+  cup_xy: [21.3834, 5.541]
+  cup_yaw_deg: 12.05

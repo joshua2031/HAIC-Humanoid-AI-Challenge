@@ -1,0 +1,14 @@
+{
+  "cmd_vel_count": 1,
+  "nonzero_cmd_vel": 0,
+  "commands_by_joint_count": {
+    "29 names, 29 values": 1810
+  },
+  "events": [],
+  "sim_clock_hz_estimate_note": "Most recent /clock received at /g1/joint_command callback",
+  "max_active_sim_gap": 0,
+  "gaps_over_200ms": [],
+  "commands_active": 0,
+  "first_joint_command_s": 0.09,
+  "last_joint_command_s": 36.262
+}

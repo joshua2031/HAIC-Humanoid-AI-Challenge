@@ -1,0 +1,146 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team 16 · 경기 경로 선택</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#152c3d;font:16px/1.6 system-ui,sans-serif;word-break:keep-all}
+main{width:min(1060px,96%);margin:34px auto}header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:29px;letter-spacing:-1.2px;margin:0}h2{font-size:18px;margin:0 0 9px}p{margin:5px 0}small,.muted{color:#516679;font-size:14px}
+article,section{border-radius:15px;background:white;padding:22px;border:1px solid #dbe3e9;margin-top:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1.6fr 2.3fr;gap:14px}label{font-size:14px;font-weight:600}
+input,select,textarea,button{border-radius:9px;padding:10px 12px;background:#f6f9fb;border:1px solid #cbd8df;color:inherit;font:inherit;width:100%}
+button{background:#055d56;color:white;font-weight:600;cursor:pointer;width:auto;border:none}button:hover{background:#084744}
+button:disabled{opacity:.5;cursor:default}label>select,label>input{margin-top:5px;font-size:16px;font-weight:400}input[type=checkbox]{width:auto;accent-color:#055d56}
+#risk{padding:8px 12px;background:#fff1da;color:#834307;border-radius:8px}
+#answer{background:#112e3d;color:#f5fafc;border:0}#answer small{color:#bdd3da}
+#sequence{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:13px 0}
+#sequence b{display:inline-block;font:600 21px system-ui;background:#1c4756;padding:10px 17px;border-radius:7px}
+#sequence b:nth-of-type(1){background:#98edd2;color:#10392e}#sequence span{color:#8bb1bf}
+#track{font-size:19px;color:#a1ebd7;font-weight:650}textarea{height:104px;resize:vertical;margin:6px 0;background:white;font:16px/1.55 ui-monospace,monospace}
+table{width:100%;border-collapse:collapse;font-size:15px;text-align:left}th,td{text-align:left;padding:9px;border-bottom:1px solid #e4e9ee}th{color:#516679}tr.sel{background:#e4f8f0;color:#004b43;font-weight:650}
+@media(max-width:690px){.grid{grid-template-columns:1fr 1fr}header{flex-wrap:wrap}main{margin:15px auto}article,section{padding:14px}h1{font-size:23px}#sequence{gap:6px}#sequence b{padding:7px;font-size:16px}textarea{height:165px}td,th{padding:5px;font-size:12px}}
+</style>
+<main>
+<header><h1>최종 배치에 맞춰 경로 고르기</h1><small>TEAM 16　/　오프라인 도구</small></header>
+<p class="muted">환경 공개 후 값을 입력하면 각 배치에서 미션 순서와 방 탐색 순서 720개 조합을 비교합니다.</p>
+<article><div class="grid">
+<label>M1의 x<input id="x" type="number" step="any" min="14" max="17" value="15.5" required></label>
+<label>M1의 y<input id="y" type="number" step="any" min="1" max="20" value="18" required></label>
+<label>M2 목표색<select id="color"><option value="green">초록 · green</option><option value="blue">파랑 · blue</option><option value="orange">주황 · orange</option></select></label>
+<label>교실 위치<select id="room"><option value="0">북쪽 · 큰 y · M2 쪽</option><option value="1">가운데 · M3 출구 앞</option><option value="2">남쪽 · 작은 y · 축구장 쪽</option></select></label>
+</div>
+<p style="margin-top:14px"><label><input id="fast" type="checkbox" checked> 두 방이 확실하면 세 번째 방을 추론</label></p>
+<p id="risk" hidden>룰북 15쪽에는 세 방 탐색이 명시돼 있습니다. 두 방만 보고 나머지를 추론해도 되는지는 확인되지 않았습니다.</p>
+<p id="err" role="alert" style="color:#b23333"></p>
+<small>교실 위치는 여기서 경로를 계산할 때만 씁니다. M2에서 목표 고깔이 놓인 위치는 세 가지 경우의 평균을 씁니다.</small></article>
+<section id="answer"><small>추천 미션 순서</small><div id="sequence"></div><div id="track"></div><p id="note"></p>
+<small>G1이 이동하지 않는 M5는 M4 직후로 통일했습니다. M3은 입구에서 출구로만 진행합니다.</small></section>
+<section><header><h2>웹에 한 번 입력할 영어 명령</h2><button id="copy">명령 복사</button></header>
+<textarea id="prompt" aria-label="영문 명령" spellcheck="false" readonly></textarea><small id="feedback" role="status">번호 없이 행동을 설명합니다. 목표 좌표와 고깔 색, 문 탐색 순서만 포함합니다.</small></section>
+<article><h2>같은 좌표에서 교실 위치별 추천 경로</h2>
+<table><thead><tr><th>교실</th><th>미션 순서</th><th>방 탐색 순서</th><th>이동 추정</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="muted">이동 추정치는 공개 지형에서 미션 간 이동과 복도 탐색을 비교한 값입니다. 낭떠러지 통과, 팔 작업, 공 탐색과 킥 등 공통 동작은 제외했습니다. 실제 완주 시간은 달라집니다.</p></article>
+</main>
+<script id="engine">
+const S=['north','middle','south'], K=['북','중','남'], Y=[17.5,10.5,3.59], pi=Math.PI;
+function permutations(v){return v.length?v.flatMap(x=>permutations(v.filter(y=>y!==x)).map(p=>[x,...p])):[[]]}
+const orders=permutations([1,2,3,4,6]),doors=permutations([0,1,2]);
+function diff(a,b){return Math.abs(((a-b+3*pi)%(2*pi))-pi)}
+function leg(p,m,order,g,school,quick){
+ let t=0,d=0;
+ function move(x,y,yaw=null,stop=true){
+  const dx=x-p[0],dy=y-p[1],r=Math.hypot(dx,dy),h=r>.13?Math.atan2(dy,dx):p[2],a=yaw===null?h:yaw;
+  t+=r/.515+(Math.max(0,diff(p[2],h)-Math.min(.48,r*.4))+Math.max(0,diff(a,h)-Math.min(.40,r*.28)))/.62+(stop&&r>.13?1.25:0);
+  d+=r;p=[x,y,a];
+ }
+ if(p[0]>18)move(17.42,p[1],null,false);
+ if(p[1]>21){move(15.5,21.65,null,false);move(15.5,20.45,null,false)}
+ if(p[0]<13){move(12.28,9.10,null,false);move(13.74,9.10,null,false)}
+ if(m===1)move(...g);
+ if(m===2){if(p[1]<20.32)move(15.5,20.32,null,false);move(15.5,21.7,pi/2)}
+ if(m===3)move(13.75,20.125,pi);
+ if(m===4){
+  const count=quick?2:3;
+  order.slice(0,count).forEach((slot,i)=>{
+   let [x,y,a]=p,cy=Y[slot];
+   const visible=x>=13.42&&x<=16.88&&Math.abs(y-cy)<=1.29&&Math.abs(a)<=.59&&Math.abs(Math.atan2(cy-y,18-x)-a)<=(x<15?.29:.245);
+   if(!visible){
+    if(i===count-1)move(17.30,cy,0);
+    else{let y2=cy+Math.max(-.98,Math.min(.98,y-cy));move(15.58,y2,Math.atan2(cy-y2,18.12-15.58))}
+   }
+   t+=.46;
+  });
+  if(p[0]>17.05&&Math.abs(p[1]-Y[school])>.25)move(16.94,p[1],null,false);
+  if(Math.abs(p[1]-Y[school])>.28)move(17.20,Y[school],null,false);
+  move(18.70,Y[school],0);
+ }
+ if(m===6){if(p[0]>14.45||Math.abs(p[1]-9.10)>.30)move(14.05,9.10);move(12.25,9.30)}
+ return [p,t,d];
+}
+function best(x,y,school,quick){
+ const ends={2:[14,15.5,17].map(v=>[v,24.05,pi/2]),3:[[13.70,11.375,0]],4:[[18.70,Y[school],0]],6:[[7.25,8.25,-1.32],[9.25,8.65,-pi/2],[11.25,7,-1.90]]};
+ let winner=null;
+ for(let missions of orders) for(let survey of doors){
+  let poses=[[16,11,0]],t=0,d=0;
+  for(let m of missions){
+   let v=poses.map(p=>leg(p,m,survey,[x,y],school,quick));
+   t+=v.reduce((s,a)=>s+a[1],0)/v.length;
+   d+=v.reduce((s,a)=>s+a[2],0)/v.length;
+   poses=ends[m]||v.map(a=>a[0]);
+  }
+  if(!winner||t<winner.t-1e-9||Math.abs(t-winner.t)<1e-9&&d<winner.d-1e-9){
+   const ids=missions.slice();ids.splice(ids.indexOf(4)+1,0,5);winner={ids,survey,t,d};
+  }
+ }
+ return winner;
+}
+function instruction(route, x, y, color, quick) {
+ const [first, second, third] = route.survey.map(i => S[i]);
+ const fmt = v => Number.isInteger(v) ? v.toFixed(1) : String(v);
+ const verb = quick ? 'prioritize' : 'visit';
+ const actions = {
+  1: 'walk to (' + fmt(x) + ', ' + fmt(y) + ') in the corridor',
+  2: 'find and approach the ' + color + ' traffic cone',
+  3: 'cross the cliff course from its entrance to its exit',
+  4: verb + ' the ' + first + ', ' + second + ', and ' + third + ' doors in that order ' +
+     'to identify the rooms and deliver the pencil to the classroom',
+  5: 'use the Panda arm to pick up the pencil and insert it into the holder',
+  6: 'find the soccer ball and kick it into the goal'
+ };
+ const clauses = route.ids.map(step => actions[step]);
+ const sentence = clause => clause[0].toUpperCase() + clause.slice(1);
+ return sentence(clauses[0]) + '. Then ' + clauses[1] + '. ' +
+        sentence(clauses[2]) + ', then ' + clauses[3] + '. Next, ' +
+        clauses[4] + '. Finally, ' + clauses[5] + '.';
+}
+</script>
+<script>
+const el=k=>document.getElementById(k);
+function update(){
+ const x=el('x').valueAsNumber,y=el('y').valueAsNumber,school=+el('room').value,c=el('color').value,quick=el('fast').checked;
+ const ok=x>=14&&x<=17&&y>=1&&y<=20;
+ el('err').textContent=ok?'':'x는 14~17, y는 1~20으로 입력하세요.';
+ el('answer').hidden=!ok;el('risk').hidden=!quick;el('copy').disabled=!ok;el('rows').replaceChildren();el('prompt').value='';
+ el('feedback').textContent='번호 없이 행동을 설명합니다. 목표 좌표와 고깔 색, 문 탐색 순서만 포함합니다.';
+ if(!ok)return;
+ const choices=S.map((_,i)=>best(x,y,i,quick)),r=choices[school],names=a=>{const labels=a.survey.map(i=>K[i]);return quick?labels[0]+' → '+labels[1]+' (필요 시 '+labels[2]+')':labels.join(' → ')};
+ el('sequence').innerHTML=r.ids.map(i=>'<b>M'+i+'</b>').join('<span>→</span>');
+ el('track').textContent='M4　'+names(r);
+ el('note').textContent=quick?'두 곳의 판정이 확실하고 서로 다르면 남은 방을 추론합니다. 모호하거나 판정이 겹칠 때만 마지막 문을 봅니다.':'세 방 모두 촬영하고, 최종 확인된 교실에 들어갑니다.';
+ el('prompt').value=instruction(r,x,y,c,quick);
+ el('prompt').style.height='auto';
+ el('prompt').style.height=(el('prompt').scrollHeight+4)+'px';
+ choices.forEach((v,i)=>{
+  const tr=el('rows').insertRow();if(i===school)tr.className='sel';
+  for(let label of [['북쪽','가운데','남쪽'][i],v.ids.join(' → '),names(v),v.t.toFixed(1)+'초'])tr.insertCell().textContent=label;
+ });
+}
+for(const n of document.querySelectorAll('input,select')){
+ n.addEventListener('input',update);
+ n.addEventListener('change',update);
+}
+el('copy').onclick=async()=>{
+ update();if(el('copy').disabled)return;
+ const p=el('prompt');p.focus();p.select();let copied=false;
+ try{await navigator.clipboard.writeText(p.value);copied=true}catch(e){try{copied=document.execCommand('copy')}catch(e){}}
+ el('feedback').textContent=copied?'복사했습니다. 대회 웹 명령창에 붙여 넣으세요.':'선택한 문장을 Ctrl+C로 복사하세요.';
+};update();
+</script></html>

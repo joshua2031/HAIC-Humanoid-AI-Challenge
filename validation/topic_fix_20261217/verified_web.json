@@ -1,0 +1,70 @@
+{
+  "sha256": "3e783c29c78cf40333c08ea5e7d6e82ece88daea8c102e33554316a875dc3868",
+  "total": {
+    "missions": 6,
+    "passed": 6,
+    "failed": 0,
+    "not_judged": 0,
+    "mission_seconds": 209.7,
+    "respawns": 0,
+    "penalty_seconds": 0.0,
+    "total_seconds": 209.7,
+    "run_seconds": 248.82,
+    "by_mission": [
+      "4 PASS 23.6s",
+      "5 PASS 53.1s",
+      "1 PASS 12.2s",
+      "2 PASS 18.5s",
+      "3 PASS 62.4s",
+      "6 PASS 39.8s"
+    ],
+    "complete": true,
+    "updated_at": "2026-12-17T23:58:57+09:00"
+  },
+  "subscribers": [
+    "/clock",
+    "/g1/respawned",
+    "/haic/m6/prepare_stance",
+    "/haic/skill_gains",
+    "/haic/skill_targets",
+    "/haic/skill_trajectory",
+    "/haic/walk_velocity",
+    "/imu",
+    "/joint_states"
+  ],
+  "joint_commands": 12324,
+  "max_gap_ms_estimate": 80,
+  "skill_handoffs": [
+    {
+      "start": 164.74,
+      "terminal": 169.72,
+      "walk_restored": 169.9,
+      "elapsed_ms_estimate": 180
+    },
+    {
+      "start": 177.34,
+      "terminal": 182.28,
+      "walk_restored": 182.46,
+      "elapsed_ms_estimate": 180
+    },
+    {
+      "start": 188.46,
+      "terminal": 193.5,
+      "walk_restored": 193.68,
+      "elapsed_ms_estimate": 180
+    },
+    {
+      "start": 234.69,
+      "terminal": 235.57,
+      "walk_restored": 235.74,
+      "elapsed_ms_estimate": 170
+    }
+  ],
+  "releases": [
+    200.86,
+    242.0
+  ],
+  "last_velocity_request_zero": true,
+  "instruction_seconds": 242.47,
+  "web_dir": "topic_fix_web_20261217"
+}

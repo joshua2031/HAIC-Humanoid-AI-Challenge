@@ -1,0 +1,5 @@
+# Numerical, image and simulator dependencies are pinned by setup/requirements.txt.
+# ROS launch's parser is absent in some minimal ROS installations.
+lark==1.3.1
+# Qwen and CLIP are served by gpu-team16 over standard-library HTTP.
+# The local jump, Panda and kick policies use the course NumPy/ONNX stack.

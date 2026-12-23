@@ -1,0 +1,11 @@
+test_cliff_abort_releases_before_publisher_cleanup (test_release.LocalRelease) ... ok
+test_correct_package (test_release.LocalRelease) ... ok
+test_kick_completion_and_abort (test_release.LocalRelease) ... ok
+test_no_kick_no_gain_publisher (test_release.LocalRelease) ... ok
+test_release_drops_requests_and_restores_on_sensors (test_release.LocalRelease) ... ok
+test_repeated_release_before_launch (test_release.LocalRelease) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.023s
+
+OK

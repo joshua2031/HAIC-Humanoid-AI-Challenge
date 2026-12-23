@@ -1,0 +1,87 @@
+{
+  "cmd_vel_count": 13,
+  "nonzero_cmd_vel": 0,
+  "commands_by_joint_count": {
+    "29 names, 29 values": 12696
+  },
+  "events": [
+    {
+      "kind": "begin",
+      "mission": 4,
+      "t": 30.122,
+      "previous_joint_time": 30.102
+    },
+    {
+      "kind": "end",
+      "mission": 4,
+      "t": 54.6,
+      "previous_joint_time": 54.58
+    },
+    {
+      "kind": "begin",
+      "mission": 5,
+      "t": 55.0,
+      "previous_joint_time": 54.98
+    },
+    {
+      "kind": "end",
+      "mission": 5,
+      "t": 108.202,
+      "previous_joint_time": 108.182
+    },
+    {
+      "kind": "begin",
+      "mission": 1,
+      "t": 108.622,
+      "previous_joint_time": 108.602
+    },
+    {
+      "kind": "end",
+      "mission": 1,
+      "t": 120.902,
+      "previous_joint_time": 120.902
+    },
+    {
+      "kind": "begin",
+      "mission": 2,
+      "t": 121.302,
+      "previous_joint_time": 121.282
+    },
+    {
+      "kind": "end",
+      "mission": 2,
+      "t": 141.302,
+      "previous_joint_time": 141.282
+    },
+    {
+      "kind": "begin",
+      "mission": 3,
+      "t": 141.702,
+      "previous_joint_time": 141.682
+    },
+    {
+      "kind": "end",
+      "mission": 3,
+      "t": 209.68,
+      "previous_joint_time": 209.68
+    },
+    {
+      "kind": "begin",
+      "mission": 6,
+      "t": 210.0,
+      "previous_joint_time": 210.0
+    },
+    {
+      "kind": "end",
+      "mission": 6,
+      "t": 252.13,
+      "previous_joint_time": 252.12
+    }
+  ],
+  "sim_clock_hz_estimate_note": "Most recent /clock received at /g1/joint_command callback",
+  "max_active_sim_gap": 0.18,
+  "gaps_over_200ms": [],
+  "commands_active": 10976,
+  "first_joint_command_s": 0.09,
+  "last_joint_command_s": 254.56
+}

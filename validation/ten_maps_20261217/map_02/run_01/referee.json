@@ -1,0 +1,627 @@
+{
+  "run": {
+    "started_at": "2026-12-17T19:50:13+09:00",
+    "package": "haic-map02-4s2e8o64",
+    "mode": "instruction (web page)",
+    "config": "/home/aril/Downloads/workspace_makingrobotai/1_FinalCompetition/server_20261217/route_validation/web_validation/ten_maps_20261217/map_02/run_01/web-config.yaml",
+    "scenario": "/home/aril/Downloads/workspace_makingrobotai/1_FinalCompetition/server_20261217/route_validation/web_validation/ten_maps_20261217/map_02/run_01/scenario.yaml",
+    "referee": {
+      "goal_radius_m": 0.5,
+      "cone_box_m": 0.5,
+      "cone_box_offset_m": 0.75,
+      "m4_room": "classroom",
+      "m1_goal": null,
+      "m2_color": null
+    },
+    "plans": [
+      {
+        "instruction": "Walk to (16.0, 18.0) in the corridor. Then find and approach the green traffic cone. Cross the cliff course from its entrance to its exit, then prioritize the north, middle, and south doors in that order to identify the rooms and deliver the pencil to the classroom. Next, use the Panda arm to pick up the pencil and insert it into the holder. Finally, find the soccer ball and kick it into the goal.",
+        "steps": [
+          "mission 1 {'goal': [16.0, 18.0]}",
+          "mission 2 {'color': 'green'}",
+          "mission 3",
+          "mission 4 {'room_order': ['north', 'middle', 'south'], 'room_priority': True}",
+          "mission 5",
+          "mission 6"
+        ],
+        "missions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "planned_at": "2026-12-17T19:50:33+09:00",
+        "seconds": 255.35
+      }
+    ],
+    "ended_at": "2026-12-17T19:54:34+09:00"
+  },
+  "missions": [
+    {
+      "mission": 1,
+      "label": "Point-goal navigation",
+      "verdict": "PASS",
+      "success": true,
+      "seconds": 16.09,
+      "started_at": "2026-12-17T19:50:33+09:00",
+      "ended_at": "2026-12-17T19:50:49+09:00",
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "0.09 m < 0.50 m from goal world (16.00, 18.00)"
+        }
+      ],
+      "reported": {
+        "status": "done",
+        "detail": ""
+      },
+      "referee": {
+        "mission": 1,
+        "pelvis": [
+          16.002,
+          17.914,
+          0.784
+        ],
+        "success": true,
+        "summary": "0.09 m < 0.50 m from goal world (16.00, 18.00)",
+        "goal": [
+          16.0,
+          18.0
+        ],
+        "goal_world": [
+          16.0,
+          18.0
+        ],
+        "distance_m": 0.086,
+        "threshold_m": 0.5
+      },
+      "data": {
+        "goal": [
+          16.0,
+          18.0
+        ]
+      },
+      "plan": 0,
+      "step": 1,
+      "of": 6
+    },
+    {
+      "mission": 2,
+      "label": "Cone colour navigation",
+      "verdict": "PASS",
+      "success": true,
+      "seconds": 19.05,
+      "started_at": "2026-12-17T19:50:50+09:00",
+      "ended_at": "2026-12-17T19:51:09+09:00",
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "green cone box: |dx| 0.01 < 0.25, |dy| 0.02 < 0.25 m"
+        }
+      ],
+      "reported": {
+        "status": "done",
+        "detail": ""
+      },
+      "referee": {
+        "mission": 2,
+        "pelvis": [
+          15.491,
+          24.032,
+          0.783
+        ],
+        "success": true,
+        "summary": "green cone box: |dx| 0.01 < 0.25, |dy| 0.02 < 0.25 m",
+        "color": "green",
+        "box_center": [
+          15.5,
+          24.05
+        ],
+        "box_m": 0.5,
+        "dx_m": -0.009,
+        "dy_m": -0.018
+      },
+      "data": {
+        "color": "green",
+        "detected_cone": [
+          15.5,
+          24.8
+        ],
+        "observations": [
+          [
+            15.500963046462038,
+            24.64925702629146,
+            0.3496877198775563
+          ]
+        ],
+        "extra_turns": 0,
+        "detection_reason": "single_rgbd"
+      },
+      "plan": 0,
+      "step": 2,
+      "of": 6
+    },
+    {
+      "mission": 3,
+      "label": "Cliff crossing",
+      "verdict": "PASS",
+      "success": true,
+      "seconds": 62.03,
+      "started_at": "2026-12-17T19:51:11+09:00",
+      "ended_at": "2026-12-17T19:52:13+09:00",
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "crossed entrance -> exit; pelvis (13.70, 11.37) inside the exit zone x 13.00..14.20, y 10.78..11.97"
+        }
+      ],
+      "reported": {
+        "status": "done",
+        "detail": ""
+      },
+      "referee": {
+        "mission": 3,
+        "pelvis": [
+          13.704,
+          11.37,
+          0.784
+        ],
+        "success": true,
+        "summary": "crossed entrance -> exit; pelvis (13.70, 11.37) inside the exit zone x 13.00..14.20, y 10.78..11.97",
+        "crossed": true,
+        "in_exit_zone": true,
+        "exit_zone": [
+          13.0,
+          14.2,
+          10.775,
+          11.975
+        ]
+      },
+      "data": {
+        "jumps": 3,
+        "elapsed_s": 40.980000000000004
+      },
+      "plan": 0,
+      "step": 3,
+      "of": 6
+    },
+    {
+      "mission": 4,
+      "label": "Semantic delivery",
+      "verdict": "PASS",
+      "success": true,
+      "seconds": 37.96,
+      "started_at": "2026-12-17T19:52:14+09:00",
+      "ended_at": "2026-12-17T19:52:52+09:00",
+      "checks": [
+        {
+          "name": "rooms",
+          "ok": true,
+          "summary": "3/3 rooms right"
+        },
+        {
+          "name": "delivery",
+          "ok": true,
+          "summary": "pelvis (18.68, 10.50) in classroom; target classroom x 18.25..23.00, y 7.10..13.90"
+        }
+      ],
+      "reported": {
+        "status": "done",
+        "detail": ""
+      },
+      "referee": {
+        "mission": 4,
+        "pelvis": [
+          18.68,
+          10.499,
+          0.784
+        ],
+        "success": true,
+        "summary": "pelvis (18.68, 10.50) in classroom; target classroom x 18.25..23.00, y 7.10..13.90",
+        "room": "classroom",
+        "room_box": [
+          18.25,
+          23.0,
+          7.1,
+          13.9
+        ],
+        "pelvis_room": "classroom",
+        "rooms": {
+          "medical": [
+            18.25,
+            23.0,
+            14.1,
+            20.9
+          ],
+          "classroom": [
+            18.25,
+            23.0,
+            7.1,
+            13.9
+          ],
+          "cafeteria": [
+            18.25,
+            23.0,
+            0.1,
+            6.9
+          ]
+        }
+      },
+      "data": {
+        "rooms": [
+          "medical",
+          "classroom",
+          "cafeteria"
+        ],
+        "vlm_backend": "team",
+        "vlm_scores": [
+          [
+            6.771242451232697e-09,
+            0.9999999665586399,
+            2.6670117666173636e-08
+          ],
+          [
+            0.9999996055270696,
+            1.0740957949216606e-08,
+            3.837319724920305e-07
+          ],
+          null
+        ],
+        "evidence": [
+          "CLIP + v1217b linear head, 1 RGB view(s)",
+          "CLIP + v1217b linear head, 1 RGB view(s)",
+          null
+        ],
+        "assignment_log_margin": null,
+        "observations": [
+          {
+            "slot": "north",
+            "decision": "outside",
+            "front_confidence": 0.9999999665586399,
+            "front_top1": "medical",
+            "front_cutoff": 0.95,
+            "room_head": "v1217b",
+            "yaw_attempts": [
+              0.4037884362800619
+            ],
+            "valid_yaws": [
+              0.4037884362800619
+            ],
+            "corridor": {
+              "slot": "north",
+              "pose": [
+                15.67379328176021,
+                16.53740883628277,
+                0.4037884362800619
+              ],
+              "decision": "outside",
+              "mode": "long",
+              "room_head": "v1217b",
+              "confidence": 0.9999999665586399,
+              "cutoff": 0.95,
+              "top": "medical",
+              "scores": [
+                6.771242451232697e-09,
+                0.9999999665586399,
+                2.6670117666173636e-08
+              ]
+            }
+          },
+          {
+            "slot": "middle",
+            "decision": "outside",
+            "front_confidence": 0.9999996055270696,
+            "front_top1": "classroom",
+            "front_cutoff": 0.95,
+            "room_head": "v1217b",
+            "yaw_attempts": [
+              0.0
+            ],
+            "valid_yaws": [
+              0.0
+            ],
+            "corridor": {
+              "slot": "middle",
+              "x": 17.3,
+              "pose": [
+                17.3393588991801,
+                10.549664178113497,
+                -0.027998395321574332
+              ],
+              "decision": "outside",
+              "room_head": "v1217b",
+              "confidence": 0.9999996055270696,
+              "cutoff": 0.95,
+              "top": "classroom",
+              "scores": [
+                0.9999996055270696,
+                1.0740957949216606e-08,
+                3.837319724920305e-07
+              ]
+            }
+          }
+        ],
+        "pair_decision": {
+          "reason": "accepted",
+          "winner": 2,
+          "score": 0.9968302121923914,
+          "ordered": [
+            "medical",
+            "classroom"
+          ],
+          "probabilities": [
+            4.4557193908664097e-07,
+            2.875338825788798e-07,
+            0.9968302121923914,
+            5.292907942560293e-06,
+            5.171655804801378e-06,
+            3.392499102903579e-07,
+            0.0031582508881291904
+          ],
+          "confirmed_closeups": [],
+          "inferred_slot": "south",
+          "inferred_room": "cafeteria"
+        }
+      },
+      "plan": 0,
+      "step": 4,
+      "of": 6,
+      "rooms": {
+        "ok": true,
+        "correct": 3,
+        "total": 3,
+        "truth": "north medical | middle classroom | south cafeteria",
+        "answer": "north medical | middle classroom | south cafeteria",
+        "rows": [
+          {
+            "room": "medical",
+            "slot": "north",
+            "answer_xy": [
+              20.625,
+              17.5
+            ],
+            "answer_in": "medical",
+            "ok": true
+          },
+          {
+            "room": "classroom",
+            "slot": "middle",
+            "answer_xy": [
+              20.625,
+              10.5
+            ],
+            "answer_in": "classroom",
+            "ok": true
+          },
+          {
+            "room": "cafeteria",
+            "slot": "south",
+            "answer_xy": [
+              20.625,
+              3.5
+            ],
+            "answer_in": "cafeteria",
+            "ok": true
+          }
+        ],
+        "given": {
+          "medical": [
+            20.625,
+            17.5
+          ],
+          "classroom": [
+            20.625,
+            10.5
+          ],
+          "cafeteria": [
+            20.625,
+            3.5
+          ]
+        }
+      }
+    },
+    {
+      "mission": 5,
+      "label": "Pencil pick-and-place (Panda)",
+      "verdict": "PASS",
+      "success": true,
+      "seconds": 53.1,
+      "started_at": "2026-12-17T19:52:53+09:00",
+      "ended_at": "2026-12-17T19:53:46+09:00",
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "pencil tip 0.145 > 0.02 m below the rim, inside the opening, released"
+        }
+      ],
+      "reported": {
+        "status": "done",
+        "detail": "Learned Cartesian policy finished; referee determines insertion"
+      },
+      "referee": {
+        "mission": 5,
+        "pelvis": [
+          18.681,
+          10.502,
+          0.784
+        ],
+        "success": true,
+        "summary": "pencil tip 0.145 > 0.02 m below the rim, inside the opening, released",
+        "tilt_deg": 24.06,
+        "tip_depth_m": 0.145,
+        "in_opening": true,
+        "held": false
+      },
+      "data": {},
+      "plan": 0,
+      "step": 5,
+      "of": 6
+    },
+    {
+      "mission": 6,
+      "label": "Soccer goal scoring",
+      "verdict": "PASS",
+      "success": true,
+      "seconds": 41.9,
+      "started_at": "2026-12-17T19:53:48+09:00",
+      "ended_at": "2026-12-17T19:54:30+09:00",
+      "checks": [
+        {
+          "name": "check",
+          "ok": true,
+          "summary": "ball (8.82, 0.80) inside the goal (centre x 6.82..11.68, y 0.66..1.96: whole ball past the line, between the posts)"
+        }
+      ],
+      "reported": {
+        "status": "done",
+        "detail": ""
+      },
+      "referee": {
+        "mission": 6,
+        "pelvis": [
+          9.215,
+          8.65,
+          0.784
+        ],
+        "success": true,
+        "summary": "ball (8.82, 0.80) inside the goal (centre x 6.82..11.68, y 0.66..1.96: whole ball past the line, between the posts)",
+        "ball": [
+          8.822,
+          0.797,
+          0.11
+        ],
+        "goal_box": [
+          6.82,
+          11.68,
+          0.66,
+          1.96,
+          1.93
+        ]
+      },
+      "data": {
+        "swings": 1,
+        "retreat_m": 0.0,
+        "recovered": true,
+        "local_adjustments": 0,
+        "approaches": 1,
+        "blocked": {},
+        "visually_confirmed_goal": false,
+        "from_door": true,
+        "first_stop_ready": true,
+        "corrections": 0,
+        "door_s": 233.3,
+        "door_xy": [
+          12.393516194788033,
+          9.264502778444538
+        ],
+        "first_seen_s": 234.0,
+        "door_ball": [
+          9.246496865140491,
+          8.18157645054366
+        ],
+        "found_s": 234.3,
+        "near_view_s": 243.6,
+        "near_ball": [
+          9.239501371320593,
+          8.192187151383148
+        ],
+        "lean_limit": 0.06494401479088388,
+        "cruise": 0.335,
+        "scheduled_launch": 248.2923911061652,
+        "approach_start": 243.73,
+        "closest_stance_m": 0.05467328476045774,
+        "last_cruise": 0.335,
+        "predicted_base": [
+          0.06263489289282771,
+          0.22633337905984682
+        ],
+        "preferred_phase": false,
+        "predicted_stop": [
+          0.051632525289988074,
+          -0.016170717645587078,
+          0.0007882733166324226
+        ],
+        "brake_s": 247.1,
+        "first_stop_error": [
+          -0.002064691301713115,
+          -0.01871528777934368,
+          -0.007611195435677898
+        ],
+        "last_stop_error": [
+          -0.002064691301713115,
+          -0.01871528777934368,
+          -0.007611195435677898
+        ],
+        "stops": [
+          {
+            "preferred": false,
+            "width": 0.22633337905984682,
+            "bias_m": 0.0,
+            "error": [
+              -0.002064691301713115,
+              -0.01871528777934368,
+              -0.007611195435677898
+            ]
+          }
+        ],
+        "lean": 0.007559023926883105,
+        "launch": 248.18,
+        "ball": [
+          9.235063352397665,
+          8.186419435561518
+        ],
+        "goal_x": 8.75144438183275,
+        "launch_stride": 0.017357503041617484,
+        "launch_width": 0.21737954389591463,
+        "error": [
+          0.005560169421548911,
+          -0.0013462174147514123,
+          -0.018066912219902864
+        ],
+        "wait_s": 0.4900000000000091,
+        "keeper_now": 7.086602515202443,
+        "keeper_crossing": 11.43878289327205,
+        "arrival": 249.77327523182905,
+        "fit": [
+          2.1902614550353965,
+          -0.023052469936672072
+        ],
+        "margin_m": 1.2924511379757484,
+        "cameras": 14,
+        "partial": 2,
+        "keeper_samples": 15,
+        "keeper_lidar_samples": 4
+      },
+      "plan": 0,
+      "step": 6,
+      "of": 6
+    }
+  ],
+  "total": {
+    "missions": 6,
+    "passed": 6,
+    "failed": 0,
+    "not_judged": 0,
+    "mission_seconds": 230.13,
+    "respawns": 0,
+    "penalty_seconds": 0.0,
+    "total_seconds": 230.13,
+    "run_seconds": 261.17,
+    "by_mission": [
+      "1 PASS 16.1s",
+      "2 PASS 19.1s",
+      "3 PASS 62.0s",
+      "4 PASS 38.0s",
+      "5 PASS 53.1s",
+      "6 PASS 41.9s"
+    ],
+    "complete": true,
+    "updated_at": "2026-12-17T19:54:34+09:00"
+  }
+}

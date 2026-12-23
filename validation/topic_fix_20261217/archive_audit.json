@@ -1,0 +1,43 @@
+{
+  "sha256": "3e783c29c78cf40333c08ea5e7d6e82ece88daea8c102e33554316a875dc3868",
+  "files": 103,
+  "changed": [
+    "custom/TEAM_SETUP.md",
+    "custom/gait_node.py",
+    "custom/mission_3/transfer/ros_player.py",
+    "custom/mission_6/mission_6.py",
+    "custom/sensor_walk.py"
+  ],
+  "added": [],
+  "previous_sha256": "a0a4aaa3d3bb564f5a7c02222910239b22ce05a22abcc6dce05ff4da0faebc82",
+  "official_files_unchanged": 2212,
+  "remaining_g1_topic_strings": {
+    "/g1/respawned": [
+      "custom/common.py#52",
+      "custom/gait_node.py#96",
+      "custom/localization_node.py#57"
+    ],
+    "/g1/joint_command": [
+      "custom/gait_node.py#83"
+    ],
+    "/g1/joint_gains": [
+      "custom/gait_node.py#84"
+    ]
+  },
+  "unchanged_model_files": [
+    "custom/gait/g1_29dof_velocity.onnx",
+    "custom/mission_3/transfer/broad_jump.npz",
+    "custom/mission_3/transfer/gap_response.npz",
+    "custom/mission_4/pair_v1217b.npz",
+    "custom/mission_4/room_v1217b.npz",
+    "custom/mission_6/entry_ball.npz",
+    "custom/mission_6/entry_brake.npz",
+    "custom/mission_6/entry_guard.npz",
+    "custom/mission_6/entry_keeper.npz",
+    "custom/mission_6/entry_strike.npz",
+    "custom/mission_6/entry_support.npz",
+    "custom/mission_6/field_ball.npz",
+    "custom/mission_6/field_guard.npz",
+    "custom/panda/models/cartesian_bc.npz"
+  ]
+}
